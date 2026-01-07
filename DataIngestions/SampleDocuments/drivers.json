@@ -1,0 +1,102 @@
+[
+  {
+    "firstName": "John",
+    "lastName": "Doe",
+    "licenseNumber": "A1234567",
+    "phone": "+1234567890",
+    "email": "john.doe@email.com",
+    "address": "123 Main St, Springfield",
+    "dateOfBirth": "1985-04-12",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "licenseNumber": "B2345678",
+    "phone": "+1234567891",
+    "email": "jane.smith@email.com",
+    "address": "456 Oak Ave, Metropolis",
+    "dateOfBirth": "1990-07-23",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "Michael",
+    "lastName": "Johnson",
+    "licenseNumber": "C3456789",
+    "phone": "+1234567892",
+    "email": "michael.johnson@email.com",
+    "address": "789 Pine Rd, Gotham",
+    "dateOfBirth": "1978-11-05",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "Emily",
+    "lastName": "Davis",
+    "licenseNumber": "D4567890",
+    "phone": "+1234567893",
+    "email": "emily.davis@email.com",
+    "address": "321 Maple St, Star City",
+    "dateOfBirth": "1992-02-17",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "William",
+    "lastName": "Brown",
+    "licenseNumber": "E5678901",
+    "phone": "+1234567894",
+    "email": "william.brown@email.com",
+    "address": "654 Cedar Ave, Central City",
+    "dateOfBirth": "1980-09-30",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "Olivia",
+    "lastName": "Wilson",
+    "licenseNumber": "F6789012",
+    "phone": "+1234567895",
+    "email": "olivia.wilson@email.com",
+    "address": "987 Birch Blvd, Coast City",
+    "dateOfBirth": "1988-12-14",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "James",
+    "lastName": "Martinez",
+    "licenseNumber": "G7890123",
+    "phone": "+1234567896",
+    "email": "james.martinez@email.com",
+    "address": "159 Spruce Dr, Keystone",
+    "dateOfBirth": "1975-06-21",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "Sophia",
+    "lastName": "Garcia",
+    "licenseNumber": "H8901234",
+    "phone": "+1234567897",
+    "email": "sophia.garcia@email.com",
+    "address": "753 Willow Ln, Blüdhaven",
+    "dateOfBirth": "1995-03-10",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "Benjamin",
+    "lastName": "Lee",
+    "licenseNumber": "I9012345",
+    "phone": "+1234567898",
+    "email": "benjamin.lee@email.com",
+    "address": "852 Aspen Ct, Smallville",
+    "dateOfBirth": "1983-08-27",
+    "totalCarRental": 0
+  },
+  {
+    "firstName": "Ava",
+    "lastName": "Clark",
+    "licenseNumber": "J0123456",
+    "phone": "+1234567899",
+    "email": "ava.clark@email.com",
+    "address": "951 Redwood St, Fawcett City",
+    "dateOfBirth": "1998-01-19",
+    "totalCarRental": 0
+  }
+]

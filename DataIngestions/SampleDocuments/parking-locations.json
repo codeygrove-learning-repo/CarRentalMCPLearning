@@ -1,0 +1,58 @@
+[
+	{
+        "id": 1,
+		"name": "Downtown Carpark",
+		"address": "31 Customs Street West, Auckland CBD, Auckland 1010, New Zealand",
+		"latitude": -36.8445,
+		"longitude": 174.7633,
+		"parkingLotNo": 1944
+	},
+	{
+        "id": 2,
+		"name": "Victoria Street Carpark",
+		"address": "30-44 Victoria Street West, Auckland CBD, Auckland 1010, New Zealand",
+		"latitude": -36.8497,
+		"longitude": 174.7622,
+		"parkingLotNo": 850
+	},
+	{
+        "id": 3,
+		"name": "Civic Carpark",
+		"address": "Civic Car Park, 299 Queen Street, Auckland CBD, Auckland 1010, New Zealand",
+		"latitude": -36.8521,
+		"longitude": 174.7636,
+		"parkingLotNo": 928
+	},
+	{
+        "id": 4,
+		"name": "Parnell Carpark",
+		"address": "2 Cheshire Street, Parnell, Auckland 1052, New Zealand",
+		"latitude": -36.8529,
+		"longitude": 174.7802,
+		"parkingLotNo": 120
+	},
+	{
+		"id": 5,
+		"name": "Queen Street On-Street Parking",
+		"address": "Queen Street, Auckland CBD, Auckland 1010, New Zealand",
+		"latitude": -36.8485,
+		"longitude": 174.7650,
+		"parkingLotNo": 25
+	},
+	{
+		"id": 6,
+		"name": "Symonds Street On-Street Parking",
+		"address": "Symonds Street, Grafton, Auckland 1010, New Zealand",
+		"latitude": -36.8570,
+		"longitude": 174.7695,
+		"parkingLotNo": 18
+	},
+	{
+		"id": 7,
+		"name": "Ponsonby Road On-Street Parking",
+		"address": "Ponsonby Road, Ponsonby, Auckland 1011, New Zealand",
+		"latitude": -36.8552,
+		"longitude": 174.7475,
+		"parkingLotNo": 30
+	}
+]

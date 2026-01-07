@@ -1,0 +1,63 @@
+[
+	{
+		"id": 1,
+		"make": "Toyota",
+		"model": "Camry",
+		"year": 2021,
+		"color": "White",
+		"licensePlate": "ABC1234",
+		"status": "available",
+		"pricePerDay": 45.0
+	},
+	{
+		"id": 2,
+		"make": "Honda",
+		"model": "Civic",
+		"year": 2020,
+		"color": "Black",
+		"licensePlate": "XYZ5678",
+		"status": "rented",
+		"pricePerDay": 40.0
+	},
+	{
+		"id": 3,
+		"make": "Ford",
+		"model": "Focus",
+		"year": 2019,
+		"color": "Blue",
+		"licensePlate": "LMN2468",
+		"status": "maintenance",
+		"pricePerDay": 38.0
+	}
+	,
+	{
+		"id": 4,
+		"make": "Honda",
+		"model": "Fit",
+		"year": 2022,
+		"color": "Silver",
+		"licensePlate": "FIT2022",
+		"status": "available",
+		"pricePerDay": 37.0
+	},
+	{
+		"id": 5,
+		"make": "Toyota",
+		"model": "Yaris",
+		"year": 2021,
+		"color": "Red",
+		"licensePlate": "YRS1122",
+		"status": "available",
+		"pricePerDay": 36.0
+	},
+	{
+		"id": 6,
+		"make": "Nissan",
+		"model": "Note",
+		"year": 2020,
+		"color": "Grey",
+		"licensePlate": "NT2020",
+		"status": "available",
+		"pricePerDay": 35.0
+	}
+]
